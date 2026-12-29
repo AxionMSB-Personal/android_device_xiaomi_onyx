@@ -2,8 +2,12 @@ type hal_quickcamera_service, hal_service_type, protected_service, service_manag
 
 allow hal_quickcamera platform_app:binder { call transfer };
 allow hal_quickcamera platform_app:fd *;
+allow hal_quickcamera platform_app_36:binder { call transfer };
+allow hal_quickcamera platform_app_36:fd *;
 allow hal_quickcamera priv_app:binder { call transfer };
 allow hal_quickcamera priv_app:fd *;
+allow hal_quickcamera priv_app_36:binder { call transfer };
+allow hal_quickcamera priv_app_36:fd *;
 allow hal_quickcamera system_app:binder { call transfer };
 allow hal_quickcamera system_app:fd *;
 allow hal_quickcamera system_server:binder { call transfer };
